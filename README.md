@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stout_cedar_4589), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-20 |
+| [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-10-20 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-19 |
 | [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-10-14 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-14 |
