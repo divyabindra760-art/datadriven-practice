@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stout_cedar_4589), committ
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-10-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-14 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-14 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-14 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-14 |
 
 <!-- datadriven:index:end -->
 
