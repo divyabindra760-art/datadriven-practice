@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stout_cedar_4589), committ
 |---|---|---|---|
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-10-20 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-19 |
-| [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-10-14 |
+| [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-10-14 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-14 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-14 |
